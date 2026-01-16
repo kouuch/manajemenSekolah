@@ -51,7 +51,7 @@
 ### Langkah-langkah
 1. **Clone Proyek**:
    ```bash
-   git clone https://github.com/your-username/manajemenSekolah.git
+   git clone https://github.com/kouuch/manajemenSekolah.git
    ```
 2. **Setup Database**:
    - Buat database baru bernama `db_sekolah`.
